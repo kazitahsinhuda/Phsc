@@ -1,5 +1,8 @@
-# WORDLE
+# WORDLE — Android word puzzle
 
-This repository is being repurposed from PHSC study materials into the WORDLE Android game project.
+Offline-first Android word puzzle prototype built with Kotlin and Jetpack Compose.
 
-The previous PHSC files have been removed from the current main branch.
+## Build
+Open in Android Studio with JDK 17 and allow Gradle sync. Build using **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
+
+GitHub Actions builds a debug APK on pushes to main. Current version: playable 5-letter prototype. Planned 4/5/6-letter modes, expanded vocabulary, hundreds of curated levels, persistence and progression remain to be implemented.
